@@ -3,17 +3,26 @@ body{
     background-color: rgb(15, 2, 20);
     color: rgb(5, 158, 125);
     text-align: center;
-    font-size: 1.5rem;
+   
 }
 
 video{
     height: 360px;
     width: 360px;
+    float: left;
+    margin-right: 15px;
+    display: block;
 
 }
 
+
 img{
-    margin-right: 30px;
     height: 360px;
     width: 360px;
+    border: 20rem;
+}
+
+
+.foto {
+    border: 14px;
 }

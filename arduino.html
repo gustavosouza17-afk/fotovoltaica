@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Sistemas Fotovoltaicos</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="./index.html">principal</a>
+            <a href="./placas.html">placas Intelbras</a>
+             <a href="./radiação.html">-Radiacao-solar-</a>
+             <a href="./arduino.html">arduino</a>
+        </nav>
+        <main>
+           
+            <h1>arduino </h1>
+            <p>Ele consiste em uma placa eletrônica com um microcontrolador (o "cérebro" do sistema) e um ambiente de desenvolvimento integrado (IDE) que permite programá-la para interagir com o ambiente físico.
+                Hardware (A Placa): É uma placa de circuito impresso que possui um microcontrolador, pinos de entrada/saída (digitais e analógicos) para conectar sensores e atuadores (como LEDs e motores), e uma interface USB para comunicação e programação via computador. </p>
+                <p>Aplicações e Projetos
+                    A versatilidade do Arduino permite uma ampla gama de aplicações, desde projetos simples até sistemas complexos de automação e robótica. 
+                    Automação Residencial: Controle de iluminação, sistemas de irrigação automáticos, fechaduras eletrônicas com RFID e alarmes.
+                    Robótica: Construção de robôs autônomos que desviam de obstáculos, braços robóticos, robôs cortadores de grama e veículos controlados remotamente.
+                    Monitoramento e Instrumentação: Desenvolvimento de termômetros digitais, medidores de RPM, sensores de umidade do solo e rastreadores de fitness.
+                    Projetos Educacionais e Criativos: Criação de instrumentos musicais interativos, jogos (como o da cobrinha ou xadrez digital), máquinas de vendas DIY e até máquinas de café espresso automatizadas. </p>
+                    <img src="./aduino.png" alt=".foto">
+                   <h3>A linguagen de programação do arduino</h3>
+                  
+                  
+                    <p>Software (A IDE): O software do Arduino é um Ambiente de Desenvolvimento Integrado (IDE) gratuito, multiplataforma (Windows, macOS e Linux) e fácil de usar. A programação é feita em uma linguagem baseada em C/C++ simplificada, usando "sketches" (programas) que são carregados na memória do microcontrolador.</p>
+                  <p>A programação do Arduino é feita primariamente em um computador (seja ele Windows, macOS ou Linux). Você escreve o código, compila-o (traduz para a linguagem que o microcontrolador entende) e o carrega para a placa física.
+
+                    Software Principal: O Arduino IDE é o software oficial e gratuito onde você escreve o código (conhecido como "sketch"), seleciona o modelo da sua placa e clica em "Carregar" para transferir o programa via cabo USB.
+                    Linguagem de Programação: A linguagem utilizada é baseada em C/C++, mas simplificada com funções específicas para hardware, tornando-a acessível para iniciantes.</p> 
+                    <h3>binario,fisica e volts</h3>
+                    <p>Entrada digital (binário, físico e volts)
+                        Saída digital (binário, físico e volts)
+                        Entrada analógica (binário, físico e volts)
+                        Saída Analógica (binário, físico e volts) <p>Sistemas de controle industrial: Monitoramento contínuo de temperatura ou fluxo em processos químicos [1].
+                            Música e áudio: A captação de som por um microfone é um sinal analógico que depois é digitalizado para gravação [1].
+                            Eletrônicos de consumo: O controle de volume em um rádio antigo ou o joystick em um controle de videogame (que mede a posição contínua) utilizam princípios de entradas analógicas. </p>
+                            <p>Resolução (Bits): O conversor Analógico-Digital (ADC) integrado no microcontrolador ATmega328P tem uma resolução nativa de 10 bits.Isso significa que a faixa de 0 a 5 V é mapeada em \(2^{10}=1024\) valores digitais distintos, variando de 0 a 1023.Resolução de Tensão: Cada incremento no valor digital (cada "passo") representa aproximadamente 4,9 mV (milivolts):\(5V/1024\approx 0,00488V\) (ou 4,9 mV). no código, ela retorna um valor inteiro nesse intervalo de 0 a 1023, que você pode então converter de volta para volts usando a fórmula apropriada </p>
+                            <h3>qual o valor da entrada digital em volts no arduino</h3>
+                            <p>Qualquer tensão abaixo de ~1.5V é lida como LOW (0).
+                                Qualquer tensão acima de ~3.0V é lida como HIGH (1).
+                                Tensões entre 1.5V e 3.0V podem gerar resultados imprevisíveis.
+                                Para placas de 3.3V (Ex: Arduino Due, Zero, ESP32/ESP8266):
+                                Os limites são proporcionalmente menores, geralmente em torno de 0.8V (para LOW) e 2.0V (para HIGH). 
+                                Portanto, o valor que deve fornecer para garantir que  funcione corretamente é 0V para LOW e 5V (ou 3.3V) para HIGH.</p>
+                                <h3>qual o valor da saída digital em volts no arduino</h3>
+                                <p>forneça 5V ou 3.3V, ele não pode fornecer muita corrente. O máximo recomendado para cada pino digital é geralmente 20 mA</p>
+
+                                <h3>O que é um multímetro</h3>
+                                <p>ensão (Voltagem): Medida em Volts (V). Permite verificar a diferença de potencial elétrico entre dois pontos. Pode medir Corrente Contínua (DC, como em baterias de carro ou pilhas) ou Corrente Alternada (AC, como na tomada de sua casa).
+                                    Corrente Elétrica: Medida em Ampères (A). Permite saber a quantidade de eletricidade que está fluindo através de um circuito.
+                                    Resistência Elétrica: Medida em Ohms (Ω). Permite verificar a oposição que um material oferece à passagem da corrente elétrica, o que é útil para testar componentes ou cabos. </p>
+                                    <p>Multímetro Digital: Possui um visor de LCD que mostra os valores em dígitos precisos. É o tipo mais comum hoje em dia e é fácil de usar para a maioria das aplicações.
+                                   <img src="./multimetro_03-ziqmji.webp" alt="foto">    
+                                   <iframe  width="360" height="360" src="https://www.youtube.com/embed/Llq-mXM0DQk?si=v4mZwatRx7tus42z" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                                    </p>
+                                    <h3>um microcontrolador</h3>
+                                    <p>Autossuficiência: Diferente de um microprocessador (como os de computadores), que requer componentes externos adicionais (memória, interfaces) para funcionar, o microcontrolador integra tudo no mesmo chip, tornando-o compacto e eficiente.
+                                        Propósito Específico: Eles são otimizados para executar uma tarefa ou um conjunto limitado de tarefas de forma repetitiva e confiável, em vez de serem processadores de propósito geral.
+                                        Eficiência e Baixo Consumo: São projetados para serem eficientes em termos de energia e custo, o que os torna ideais para dispositivos alimentados por bateria</p>
+                                        <p>O multímetro é uma ferramenta de medição versátil que, em sua configuração padrão, pode medir tensão, corrente e resistência elétrica. As grandezas que um multímetro normalmente mede incluem: Tensão Elétrica (Voltagem): Medida em Volts (V). Pode ser medida em corrente contínua (DC, símbolo \(\={V}\) ou VDC) e corrente alternada (AC, símbolo \(\sim \) ou VAC).Corrente Elétrica (Amperagem): Medida em Amperes (A). Também pode ser medida em corrente contínua (DC, símbolo \(\={A}\) ou ADC) e corrente alternada (AC, símbolo \(\sim \) ou AAC).Resistência Elétrica: Medida em Ohms (\(\Omega \)). É usada frequentemente para testar a continuidade de cabos e fusíveis.Continuidade: Uma função audível (geralmente um bipe) que indica se há um caminho elétrico completo (circuito fechado) entre dois pontos. </p>
+                                        <img src="./qual-a-funcao-de-um-microcontrolador-930x620.jpg" alt="foto">
+                                        <iframe  width= "560" height="315" src="https://www.youtube.com/embed/wWqXWIBzr6o?si=9HhWAMqoMyk24K3j" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                                        <h3>o que é escala de medição</h3>
+                                        <p>medição é uma ferramenta usada para qualificar ou quantificar variáveis, determinando como os dados podem ser medidos e analisados estatisticamente. Existem quatro tipos principais: nominal (categorias sem ordem), ordinal (categorias com ordem), intervalar (diferenças entre valores têm significado) e razão (proporções têm significado e existe um zero absoluto). A escolha da escala depende da natureza dos dados coletados. 
+                                            Escala Nominal: Usada para categorizar dados sem qualquer ordenação.
+Exemplos: Gênero (masculino/feminino), estado civil (solteiro/casado), tipo sanguíneo.
+Escala Ordinal: Usada para categorizar dados que possuem uma ordem ou ranking, mas as diferenças entre os valores não são necessariamente iguais.
+Exemplos: Tamanhos de roupa (P, M, G), nível de satisfação (insatisfeito, neutro, satisfeito).
+Escala Intervalar: Usada para dados quantitativos onde as diferenças entre os valores são significativas, mas não há um zero absoluto verdadeiro.
+                                        </p>
+                                        <h3>qual a lei que o multímetro aplica para realizar as medidas
+                                        </h3> <p>O multímetro aplica principalmente a Lei de Ohm e, para medições em circuitos mais complexos, as Leis de Kirchhoff. Essas leis fundamentais da física e da eletricidade ditam as relações entre as grandezas elétricas que o aparelho mede. <p>
+                                            Lei de Ohm
+A Lei de Ohm é o princípio fundamental para o funcionamento de um multímetro, que relaciona a tensão (V), a corrente (I) e a resistência (R): 
+V = I × R (Tensão = Corrente × Resistência) 
+O multímetro utiliza essa relação de diferentes maneiras: 
+Medição de Tensão (Volts): Quando configurado como voltímetro, o aparelho mede a diferença de potencial (ddp) entre dois pontos do circuito.
+Medição de Corrente (Amperes): Quando configurado como amperímetro, ele mede a intensidade da corrente que passa através do circuito, baseando-se na ddp e na resistência interna conhecidas.
+Medição de Resistência (Ohms): Quando configurado como ohmímetro, o multímetro aplica uma pequena corrente conhecida (proveniente de sua bateria interna) ao componente e mede a tensão resultante. A partir desses valores, ele calcula a resistência usando a fórmula derivada da Lei de Ohm: R = V / I. 
+
+                                        </p></p> <h3>o que é teste de continuidade e para que serve</h3>
+                                        <p>O teste de continuidade é uma verificação para saber se existe uma conexão elétrica contínua (circuito fechado) entre dois pontos, usando um multímetro para medir a resistência. Ele serve para identificar falhas como fios rompidos, conexões soltas, fusíveis queimados ou trilhas de circuito danificadas, sendo crucial para garantir a segurança e o bom funcionamento de sistemas elétrico</p>
+                                        <p>Identificar falhas em cabos: Verifica se um cabo elétrico está intacto ou se há um rompimento em seu interior.
+                                            Testar componentes: Confirma se componentes como interruptores, relés, fusíveis e contatos estão funcionando corretamente.
+                                            Verificar conexões: Garante que todas as conexões elétricas foram feitas corretamente e estão firmes.
+                                            Diagnosticar circuitos: Ajuda a localizar pontos de interrupção ou curtos-circuitos em circuitos complexos.
+                                            Garantir segurança: É essencial para evitar acidentes ao verificar se um circuito está seguro antes de energizá-lo. </p>
+                                            <iframe  width="360" height="360" src="https://www.youtube.com/embed/6ZB2DZJjGEQ?si=g8l6LgJvUxQHyM-A" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                                            <h3>como é a medição de uma resistência no resistor</h3>
+                                            <p>Desligue o circuito
+
+                                                A resistência só deve ser medida com o circuito desligado, para não danificar o multímetro.
+                                                
+                                                Coloque o multímetro na escala de resistência (Ω)
+                                                
+                                                Pode ser "200 Ω", "2k", "20k", "200k", "2M", dependendo do modelo.
+                                                
+                                                Se não souber o valor do resistor, comece em uma escala mais alta e vá baixando.
+                                                
+                                                Conecte as pontas de prova
+                                                
+                                                Vermelha no V/Ω
+                                                
+                                                Preta no COM
+                                                
+                                                Encoste as pontas nos dois terminais do resistor
+                                                
+                                                Tanto faz o lado; resistência não tem polaridade.
+                                                
+                                                Leia o valor no visor
+                                                
+                                                O número que aparecer é a resistência em ohms (Ω).</p>
+                                                <h3>como é a medição de uma tensão no circuito com resistor e led</h3>
+                                                <p>A medição de tensão sempre é feita com o circuito funcionando, pois você quer ver quanta energia está passando em cada parte.
+
+                                                    2. Coloque o multímetro na função de tensão DC (V⎓ ou VDC)
+                                                    
+                                                    LED + resistor usam corrente contínua, então:
+                                                    → Selecione 20 V (ou outra escala compatível).
+                                                    
+                                                    3. Conecte as pontas de prova
+                                                    
+                                                    Preta no COM
+                                                    
+                                                    Vermelha no V
+                                                    
+                                                     4. Meça a tensão no LED
+                                                    
+                                                    Encoste as pontas DE CADA LADO do LED:
+                                                    
+                                                    Ponta vermelha no lado positivo do LED
+                                                    
+                                                    Ponta preta no lado negativo
+                                                    
+                                                    Você deve ver algo como 1,8 V, 2,2 V, 3,0 V (depende da cor do LED).
+                                                    
+                                                     5. Meça a tensão no resistor
+                                                    
+                                                    Encoste:
+                                                    
+                                                    Vermelha em um terminal do resistor
+                                                    
+                                                    Preta no outro terminal
+                                                    
+                                                     A leitura será a queda de tensão no resistor, que geralmente é o restante da tensão da fonte.
+                                                    
+                                                    Exemplo:
+                                                    Fonte = 9 V
+                                                    LED = 2 V
+                                                    Resistor = 7 V (aprox.)
+                                                    
+                                                     6. Meça a tensão total do circuito
+                                                    
+                                                    Coloque:
+                                                    
+                                                    Vermelha no positivo da fonte
+                                                    
+                                                    Preta no negativo da fonte
+                                                    
+                                                    Deve aparecer a tensão total (ex.: 5 V, 9 V).</p>
+                                                    <h3>como é a medição de uma corrente elétrica no circuito</h3>
+                                                    <p>é feita com um amperímetro (ou multímetro na função Amperes), conectando-o em série ao circuito (abrir o circuito e inserir o aparelho), para que a corrente passe por ele e seja medida em Ampères (A). Uma alternativa sem contato direto é o alicate amperímetro, que mede o campo magnético gerado pela corrente ao envolver um único cabo, sem interromper o circuito. 
+                                                         Medição em Série (com Amperímetro/Multímetro)
+                                                        Desligue a energia: Sempre desligue a fonte de energia do circuito para sua segurança.
+                                                        Configure o Multímetro: Selecione a função de corrente (DC ou AC, dependendo do circuito) e escolha uma escala acima da corrente esperada para não danificar o aparelho.
+                                                        Abra o circuito: Desconecte um fio em algum ponto do circuito onde você quer medir a corrente.
+                                                        Conecte em Série: Conecte as pontas de prova do multímetro nos pontos que foram abertos, de forma que a corrente precise passar pelo aparelho para continuar.</p>
+                                                        <h3>videos  e  fotos dos arduino</h3>
+                                                        <img src="./foto do arduino.jpeg" alt="foto"> 
+                                                        <video src="./video do arduino.mp4" controls style></video> 
+                                                        <video src="./video do led.mp4" controls style></video>
+                                                        <img src="./grafico 1.jpg" alt="">
+                                                        <img src="./grafico 2.jpg" alt="">
+                                                        <h3>fotovoltaica</h3>
+                                                    <img src="./fotovoltaica.png" alt="">
+                                                    
+                                                    </p>
+                                                        
+        </main>
+        <div>
+         
+            
+        </div>
+    </header>
+</body>
+</html>
